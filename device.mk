@@ -49,6 +49,10 @@ PRODUCT_PACKAGES += \
     WifiResDevice \
     WifiResDeviceXT2081-4
 
+# Sensors
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/sensors/hals.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/hals.conf
+
 # Properties
 PRODUCT_PACKAGES += \
     hardware.sku.XT2081-4.prop
